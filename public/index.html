@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#08111f">
+  <meta name="description" content="مسار الدخل — مركز تشغيل عربي خاص لقنوات يوتيوب">
+  <title>مسار الدخل | مركز تشغيل يوتيوب</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <section id="login-screen" class="login-screen">
+    <div class="login-orbit orbit-one"></div>
+    <div class="login-orbit orbit-two"></div>
+    <form id="login-form" class="login-card">
+      <div class="brand-mark" aria-hidden="true"><span>م</span></div>
+      <p class="eyebrow">منصة خاصة • إدارة آمنة</p>
+      <h1>مسار الدخل</h1>
+      <p class="login-copy">مركز تشغيل واحد للبحث، والإنتاج، والنشر، وتحليل أداء قناتك في يوتيوب.</p>
+      <label for="password">كلمة مرور المنصة</label>
+      <div class="password-row">
+        <input id="password" name="password" type="password" autocomplete="current-password" required placeholder="أدخل كلمة المرور">
+        <button id="toggle-password" class="icon-button" type="button" aria-label="إظهار كلمة المرور">◉</button>
+      </div>
+      <button class="primary-button wide" type="submit">دخول آمن</button>
+      <p id="login-help" class="form-help">لا تُحفظ كلمة المرور داخل المتصفح.</p>
+    </form>
+  </section>
+
+  <div id="app-shell" class="app-shell hidden">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark small"><span>م</span></div>
+        <div><strong>مسار الدخل</strong><small>YouTube Command Center</small></div>
+      </div>
+      <nav id="main-nav" class="main-nav" aria-label="التنقل الرئيسي">
+        <button class="nav-item active" data-page="overview"><span>⌂</span> نظرة عامة</button>
+        <button class="nav-item" data-page="research"><span>⌕</span> رادار المجالات</button>
+        <button class="nav-item" data-page="projects"><span>▦</span> خط الإنتاج</button>
+        <button class="nav-item" data-page="studio"><span>✦</span> الاستوديو الذكي</button>
+        <button class="nav-item" data-page="publish"><span>⇧</span> النشر والجدولة</button>
+        <button class="nav-item" data-page="analytics"><span>⌁</span> التحليلات والأرباح</button>
+        <button class="nav-item" data-page="settings"><span>⚙</span> الربط والإعدادات</button>
+      </nav>
+      <div class="sidebar-foot">
+        <div id="connection-mini" class="connection-mini"><i></i><span>يوتيوب غير مرتبط</span></div>
+        <button id="logout-button" class="text-button">تسجيل الخروج</button>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div>
+          <p id="page-kicker" class="eyebrow">مركز القرار</p>
+          <h2 id="page-title">نظرة عامة</h2>
+        </div>
+        <div class="top-actions">
+          <span id="mode-badge" class="badge subtle">بيانات حقيقية فقط</span>
+          <button id="refresh-button" class="secondary-button">تحديث البيانات</button>
+          <button id="connect-button" class="primary-button">ربط قناة يوتيوب</button>
+        </div>
+      </header>
+
+      <section class="page active" data-page-panel="overview">
+        <div id="oauth-message" class="notice hidden"></div>
+        <div class="hero-grid">
+          <article class="hero-card">
+            <div class="hero-copy">
+              <span class="status-dot"><i></i> نظام تشغيل القناة</span>
+              <h3>من الفكرة إلى النشر<br><em>في مسار واحد مضبوط</em></h3>
+              <p>قرارات المحتوى تعتمد على بيانات القناة، وكل نشر يمر بفحص الأصالة والحقوق قبل الوصول إلى جمهورك.</p>
+              <div class="hero-actions">
+                <button class="primary-button" data-go="research">ابدأ بحث مجال</button>
+                <button class="ghost-button" data-go="projects">أنشئ مشروع فيديو</button>
+              </div>
+            </div>
+            <div class="hero-meter" aria-label="جاهزية المنصة">
+              <div class="meter-ring"><span id="readiness-value">35%</span></div>
+              <small>جاهزية التشغيل</small>
+              <ul>
+                <li class="done">المنصة محمية</li>
+                <li id="ready-youtube">ربط YouTube</li>
+                <li id="ready-ai">ربط مولد النصوص</li>
+              </ul>
+            </div>
+          </article>
+          <article class="decision-card">
+            <div class="card-head"><div><p class="eyebrow">قرار اليوم</p><h3>لا تنشر قبل هذه البوابة</h3></div><span class="risk-icon">!</span></div>
+            <div class="gate-list">
+              <label><input type="checkbox"> النص يضيف تحليلاً أو سرداً أصلياً</label>
+              <label><input type="checkbox"> المواد المرئية مرخصة أو مملوكة</label>
+              <label><input type="checkbox"> الادعاءات والأرقام موثقة</label>
+              <label><input type="checkbox"> أُفصح عن المحتوى الاصطناعي عند لزومه</label>
+            </div>
+            <p class="risk-note">المحتوى الآلي المتكرر قد يحقق مشاهدات، لكنه قد يفشل في تحقيق الدخل أو يفقده لاحقاً.</p>
+          </article>
+        </div>
+
+        <div class="kpi-grid">
+          <article class="kpi"><div class="kpi-label"><span>المشاهدات</span><i>28 يوم</i></div><strong id="kpi-views">—</strong><small id="kpi-views-note">اربط القناة لعرض الرقم</small></article>
+          <article class="kpi"><div class="kpi-label"><span>وقت المشاهدة</span><i>دقيقة</i></div><strong id="kpi-watch">—</strong><small>من YouTube Analytics</small></article>
+          <article class="kpi"><div class="kpi-label"><span>صافي المشتركين</span><i>28 يوم</i></div><strong id="kpi-subs">—</strong><small>المكتسبون ناقص المفقودين</small></article>
+          <article class="kpi highlight"><div class="kpi-label"><span>الإيراد التقديري</span><i>USD</i></div><strong id="kpi-revenue">—</strong><small id="kpi-revenue-note">يظهر فقط لقناة مؤهلة</small></article>
+        </div>
+
+        <div class="content-grid two-thirds">
+          <article class="panel">
+            <div class="card-head"><div><p class="eyebrow">آخر 28 يوماً</p><h3>نبض القناة</h3></div><div class="legend"><i></i> المشاهدات</div></div>
+            <div id="overview-chart" class="chart-empty"><span>اربط القناة لعرض المنحنى الحقيقي</span></div>
+          </article>
+          <article class="panel">
+            <div class="card-head"><div><p class="eyebrow">العمل الجاري</p><h3>مشاريع الفيديو</h3></div><button class="text-button" data-go="projects">عرض الكل</button></div>
+            <div id="overview-projects" class="empty-state compact"><b>لا توجد مشاريع بعد</b><span>أنشئ أول مشروع من خط الإنتاج.</span></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="page" data-page-panel="research">
+        <div class="page-intro">
+          <div><p class="eyebrow">بحث قبل الإنتاج</p><h3>رادار المجالات والفرص</h3><p>يفحص فيديوهات حديثة عبر YouTube Data API ويقدّم مؤشراً تقديرياً، لا وعداً بالأرباح.</p></div>
+          <div class="quota-pill"><span>حماية الحصة</span><b>بحث يدوي فقط</b></div>
+        </div>
+        <form id="research-form" class="search-box">
+          <div class="search-input"><span>⌕</span><input id="research-query" required placeholder="مثال: قصص تاريخية موثقة، تقنيات السيارات، تبسيط الاقتصاد"></div>
+          <select id="research-limit" aria-label="عدد النتائج"><option value="10">10 نتائج</option><option value="15">15 نتيجة</option><option value="20">20 نتيجة</option></select>
+          <button class="primary-button" type="submit">حلّل المجال</button>
+        </form>
+        <div id="research-summary" class="research-summary hidden"></div>
+        <div id="research-results" class="result-grid"><div class="empty-state span-all"><b>ابدأ بكلمة بحث واضحة</b><span>ستظهر هنا المشاهدات، التفاعل، حداثة النتائج، ومؤشر الفرصة.</span></div></div>
+      </section>
+
+      <section class="page" data-page-panel="projects">
+        <div class="page-intro">
+          <div><p class="eyebrow">إدارة الإنتاج</p><h3>خط إنتاج الفيديو</h3><p>ثماني بوابات تمنع القفز من فكرة غير موثقة إلى نشر متسرع.</p></div>
+          <button id="new-project-button" class="primary-button">+ مشروع جديد</button>
+        </div>
+        <div class="pipeline-strip">
+          <span>1 بحث</span><i></i><span>2 عنوان</span><i></i><span>3 نص</span><i></i><span>4 صوت</span><i></i><span>5 مونتاج</span><i></i><span>6 مصغرة</span><i></i><span>7 فحص</span><i></i><span>8 نشر</span>
+        </div>
+        <div id="project-list" class="project-list"><div class="empty-state"><b>لا توجد مشاريع</b><span>أنشئ مشروعاً وحرّكه عبر مراحل الإنتاج.</span></div></div>
+      </section>
+
+      <section class="page" data-page-panel="studio">
+        <div class="page-intro">
+          <div><p class="eyebrow">مساعد إنتاج قابل للتدقيق</p><h3>الاستوديو الذكي</h3><p>يولّد مسودات، ثم يمرّرها إلى مراجعة الأصالة والمصادر قبل اعتمادها.</p></div>
+          <span id="ai-state" class="badge warning">المولد غير مربوط</span>
+        </div>
+        <div class="studio-layout">
+          <aside class="studio-tools">
+            <button class="tool-card active" data-ai-task="titles"><span>01</span><div><b>مولد العناوين</b><small>زوايا أصلية بلا تضليل</small></div></button>
+            <button class="tool-card" data-ai-task="script"><span>02</span><div><b>كاتب النص</b><small>خطاف، بنية، ومصادر</small></div></button>
+            <button class="tool-card" data-ai-task="description"><span>03</span><div><b>الوصف والفصول</b><small>SEO بلا حشو</small></div></button>
+            <button class="tool-card" data-ai-task="thumbnail"><span>04</span><div><b>مفاهيم الصورة المصغرة</b><small>تصميم أصلي قابل للاختبار</small></div></button>
+            <button class="tool-card compliance" data-ai-task="compliance"><span>05</span><div><b>مراجع الأصالة</b><small>حقوق، تكرار، وادعاءات</small></div></button>
+          </aside>
+          <form id="studio-form" class="studio-editor">
+            <div class="editor-top"><div><p class="eyebrow">الأداة النشطة</p><h3 id="studio-title">مولد العناوين</h3></div><button id="copy-output" class="secondary-button" type="button">نسخ النتيجة</button></div>
+            <label for="studio-topic">الموضوع أو العنوان</label>
+            <input id="studio-topic" required placeholder="اكتب الموضوع بدقة">
+            <label for="studio-notes">الملاحظات، الجمهور، والمصادر</label>
+            <textarea id="studio-notes" rows="5" placeholder="أضف قيودك أو روابط المصادر أو نبرة القناة..."></textarea>
+            <div class="inline-fields">
+              <label>مدة الفيديو بالدقائق<input id="studio-duration" type="number" value="8" min="1" max="120"></label>
+              <label>الجمهور<input id="studio-audience" value="الجمهور العربي"></label>
+            </div>
+            <button class="primary-button" type="submit">ولّد مسودة قابلة للمراجعة</button>
+            <div class="output-block"><div class="output-label">النتيجة</div><textarea id="studio-output" rows="13" placeholder="ستظهر المسودة هنا. لا تُنشر تلقائياً."></textarea></div>
+          </form>
+        </div>
+      </section>
+
+      <section class="page" data-page-panel="publish">
+        <div class="page-intro">
+          <div><p class="eyebrow">رفع رسمي عبر YouTube API</p><h3>النشر والجدولة</h3><p>الوضع الافتراضي «خاص» لمنع النشر العرضي. راجع الفيديو داخل YouTube Studio قبل تحويله إلى عام.</p></div>
+          <span class="badge safe">وضع آمن: خاص افتراضياً</span>
+        </div>
+        <div class="publish-layout">
+          <form id="upload-form" class="panel form-panel">
+            <h3>بيانات الفيديو</h3>
+            <label>ملف الفيديو<input id="upload-file" type="file" accept="video/*" required></label>
+            <label>العنوان<input id="upload-title" maxlength="100" required placeholder="عنوان واضح وصادق"></label>
+            <label>الوصف<textarea id="upload-description" rows="5" maxlength="5000"></textarea></label>
+            <div class="inline-fields">
+              <label>الخصوصية<select id="upload-privacy"><option value="private">خاص — موصى به</option><option value="unlisted">غير مدرج</option><option value="public">عام الآن</option></select></label>
+              <label>موعد النشر<input id="upload-schedule" type="datetime-local"></label>
+            </div>
+            <label>الكلمات المفتاحية<input id="upload-tags" placeholder="افصل بينها بفاصلة"></label>
+            <div class="check-row"><label><input id="upload-synthetic" type="checkbox"> يحتوي مواد اصطناعية واقعية تستلزم الإفصاح</label><label><input id="upload-kids" type="checkbox"> مخصص للأطفال</label></div>
+            <label class="publish-confirm"><input id="publish-confirm" type="checkbox" required> أؤكد أن الحقوق والمصادر وفحص الأصالة مكتملة.</label>
+            <button id="upload-button" class="primary-button wide" type="submit">رفع الفيديو إلى القناة</button>
+            <div id="upload-progress" class="progress hidden"><i></i><span>جاري الرفع… لا تغلق الصفحة</span></div>
+          </form>
+          <aside class="panel publish-guide">
+            <p class="eyebrow">قبل الضغط</p><h3>بوابة النشر الآمن</h3>
+            <ol><li><b>مصدر المحتوى</b><span>احتفظ بإثبات الملكية أو الترخيص.</span></li><li><b>القيمة الأصلية</b><span>تعليق وتحليل وسرد لا يمكن استبداله بقالب آلي.</span></li><li><b>الصورة المصغرة</b><span>لا تقلّد منافساً حرفياً ولا تعد بما لا يقدمه الفيديو.</span></li><li><b>التحقق البشري</b><span>شاهد النسخة النهائية كاملة قبل جعلها عامة.</span></li></ol>
+            <div class="danger-note"><b>لا يوجد زر «اربح تلقائياً»</b><span>المنصة تقلل الوقت والخطأ، لكن الربح يتوقف على الجودة، الطلب، الاحتفاظ بالمشاهد، والأهلية.</span></div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="page" data-page-panel="analytics">
+        <div class="page-intro"><div><p class="eyebrow">بيانات فعلية من القناة</p><h3>التحليلات والأرباح</h3><p>نفصل ما تعرضه YouTube فعلاً عن أي تقدير حسابي.</p></div><select id="analytics-days"><option value="28">آخر 28 يوماً</option><option value="90">آخر 90 يوماً</option><option value="365">آخر 365 يوماً</option></select></div>
+        <div class="analytics-grid">
+          <article class="panel chart-panel"><div class="card-head"><div><p class="eyebrow">الأداء اليومي</p><h3>المشاهدات</h3></div><span id="chart-period" class="badge subtle">28 يوماً</span></div><div id="analytics-chart" class="chart-empty"><span>لا توجد بيانات بعد</span></div></article>
+          <article class="panel calculator"><p class="eyebrow">سيناريو وليس وعداً</p><h3>حاسبة صافي الربح</h3><label>المشاهدات المتوقعة<input id="calc-views" type="number" value="100000" min="0"></label><label>RPM بالدولار<input id="calc-rpm" type="number" value="2.5" min="0" step="0.1"></label><label>تكلفة إنتاج الفيديو<input id="calc-cost" type="number" value="20" min="0" step="1"></label><div class="calc-result"><span>صافي تقديري</span><b id="calc-result">$230.00</b></div><small>المعادلة: المشاهدات ÷ 1000 × RPM − التكلفة. الـRPM يتغير حسب الجمهور والمجال والموسم.</small></article>
+        </div>
+        <article class="panel"><div class="card-head"><div><p class="eyebrow">المحتوى المنشور</p><h3>آخر الفيديوهات</h3></div></div><div id="video-table" class="table-wrap"><div class="empty-state compact"><b>اربط القناة</b><span>ستظهر هنا الفيديوهات وإحصاءاتها وحالة الخصوصية.</span></div></div></article>
+      </section>
+
+      <section class="page" data-page-panel="settings">
+        <div class="page-intro"><div><p class="eyebrow">التحكم والصلاحيات</p><h3>الربط والإعدادات</h3><p>المفاتيح والرموز تبقى في الخادم ومشفرة، ولا تُرسل إلى المتصفح.</p></div></div>
+        <div class="settings-grid">
+          <article class="setting-card"><div class="setting-icon youtube">▶</div><div><h3>YouTube وAnalytics</h3><p>قراءة القناة والتحليلات والإيراد، رفع الفيديو، الجدولة، تعديل البيانات والصورة المصغرة.</p><div id="youtube-setting-state" class="setting-state off"><i></i><span>غير مرتبط</span></div></div><div class="setting-actions"><button id="settings-connect" class="primary-button">ربط الحساب</button><button id="disconnect-button" class="danger-button hidden">فصل الحساب</button></div></article>
+          <article class="setting-card"><div class="setting-icon ai">AI</div><div><h3>مولد النصوص</h3><p>مزود متوافق مع OpenAI، بما في ذلك NVIDIA. لا يُحفظ المفتاح في الواجهة.</p><div id="ai-setting-state" class="setting-state off"><i></i><span>غير مضبوط</span></div></div><span class="badge subtle">إعداد خادم</span></article>
+          <article class="setting-card"><div class="setting-icon voice">◖</div><div><h3>التعليق الصوتي</h3><p>تعليق عربي متعدد اللغات عبر مزود صوت خارجي اختياري.</p><div id="voice-setting-state" class="setting-state off"><i></i><span>غير مضبوط</span></div></div><span class="badge subtle">إعداد خادم</span></article>
+        </div>
+        <article class="panel permissions-panel"><p class="eyebrow">نطاقات Google المطلوبة</p><h3>لماذا تطلب المنصة هذه الصلاحيات؟</h3><div class="permission-list"><div><code>youtube.readonly</code><span>قراءة القناة والفيديوهات</span></div><div><code>youtube.upload</code><span>رفع الفيديوهات وجدولتها</span></div><div><code>youtube.force-ssl</code><span>تعديل البيانات والصور والتعليقات</span></div><div><code>yt-analytics.readonly</code><span>قراءة الأداء</span></div><div><code>yt-analytics-monetary.readonly</code><span>قراءة الإيراد للقنوات المؤهلة فقط</span></div></div></article>
+      </section>
+    </main>
+  </div>
+
+  <dialog id="project-dialog" class="dialog">
+    <form id="project-form" method="dialog">
+      <div class="dialog-head"><div><p class="eyebrow">مشروع إنتاج</p><h3>إنشاء فيديو جديد</h3></div><button class="icon-button" value="cancel" aria-label="إغلاق">×</button></div>
+      <label>عنوان المشروع<input id="project-title" required maxlength="150" placeholder="عنوان مؤقت قابل للتعديل"></label>
+      <label>المجال<input id="project-niche" maxlength="120" placeholder="مثال: قصص تاريخية موثقة"></label>
+      <label>ملاحظات<textarea id="project-notes" rows="4"></textarea></label>
+      <button id="project-submit" class="primary-button wide" type="submit" value="default">إنشاء المشروع</button>
+    </form>
+  </dialog>
+
+  <dialog id="video-dialog" class="dialog wide-dialog">
+    <form id="video-edit-form">
+      <div class="dialog-head"><div><p class="eyebrow">تحكم مباشر</p><h3>إدارة الفيديو</h3></div><button id="video-dialog-close" class="icon-button" type="button" aria-label="إغلاق">×</button></div>
+      <input id="video-id" type="hidden">
+      <label>العنوان<input id="video-title" maxlength="100" required></label>
+      <label>الوصف<textarea id="video-description" rows="5" maxlength="5000"></textarea></label>
+      <label>الخصوصية<select id="video-privacy"><option value="private">خاص</option><option value="unlisted">غير مدرج</option><option value="public">عام</option></select></label>
+      <button class="primary-button wide" type="submit">حفظ بيانات الفيديو</button>
+      <div class="dialog-section">
+        <h4>تغيير الصورة المصغرة</h4>
+        <div class="dialog-inline"><input id="video-thumbnail" type="file" accept="image/jpeg,image/png"><button id="thumbnail-submit" class="secondary-button" type="button">رفع الصورة</button></div>
+      </div>
+      <div class="dialog-section">
+        <h4>إضافة تعليق باسم القناة</h4>
+        <div class="dialog-inline"><input id="video-comment" maxlength="9000" placeholder="اكتب التعليق"><button id="comment-submit" class="secondary-button" type="button">نشر التعليق</button></div>
+      </div>
+      <p class="dialog-warning">لا تتضمن المنصة حذف الفيديو تفادياً للحذف العرضي. الحذف يبقى داخل YouTube Studio.</p>
+    </form>
+  </dialog>
+
+  <script src="/app.js" type="module"></script>
+</body>
+</html>

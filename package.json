@@ -1,0 +1,17 @@
+{
+  "name": "masar-dakhl-youtube-os",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "منصة عربية خاصة لإدارة قناة يوتيوب ودورة إنتاج المحتوى وتحليل الربحية",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "NODE_ENV=development node --watch server.mjs",
+    "check": "node --check server.mjs && node --check public/app.js",
+    "test": "node --test"
+  },
+  "license": "UNLICENSED"
+}
